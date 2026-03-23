@@ -159,6 +159,5 @@ trivy fs --format cyclonedx --output sbom.xml .
 - **Pas d'enrichissement de vulnérabilités** — l'outil affiche les vulnérabilités présentes dans le SBOM mais ne consulte pas de base externe (NVD, OSV, EPSS)
 - **Pas de persistance** — les données ne sont pas sauvegardées entre les sessions
 - **SBOM très volumineux (>10 000 composants)** — le "Tout déplier" peut être lent ; préférer le curseur de profondeur
-
 ---
 
